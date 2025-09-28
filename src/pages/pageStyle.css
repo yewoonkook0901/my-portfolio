@@ -1,0 +1,28 @@
+.page-container {
+    margin-top: 80px;
+    padding:20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+ 
+}
+
+.page-card {
+  background: #8fc8ee; 
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 60%;
+}
+
+.page-card h1 {
+  color: #e3a9f8;
+  margin-bottom: 15px;
+}
+
+.page-card p {
+  font-size: 18px;
+  color: #444;
+}
