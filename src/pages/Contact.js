@@ -20,7 +20,7 @@ function Contact() {
   
   const handleSubmit = (e) => {
     e.preventDefault();
-    alert("✅ Thank you! Your message has been submitted.");
+    alert(" Thank you! Your message has been submitted.");
     navigate("/"); 
   };
 
