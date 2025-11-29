@@ -44,10 +44,11 @@ function About() {
           My goal is to contribute to <span style={{ color: "#ff8c94" }}>innovative health informatics projects</span>, 
           continuously enhance my <b style={{ color: "#9370db" }}>software development and data management skills</b>, 
           and grow into a professional who bridges advanced technology with healthcare.
-    
+           
+           This paragraph is added for CI/CD testing.
 
         </p>
-        <p>This paragraph is added for CI/CD testing.</p>
+      
 
       </div>
     </div>
